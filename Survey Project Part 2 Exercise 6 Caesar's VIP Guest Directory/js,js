@@ -1,0 +1,32 @@
+const guests = {
+  ANTONY: {
+    title: "General",
+    region: "Rome",
+    dietaryPreference: "Vegetarian",
+    pastGifts: ["Golden Laurel", "Chariot"]
+  },
+  CICERO: {
+    title: "Orator",
+    region: "Arpinum",
+    dietaryPreference: "Omnivore",
+    pastGifts: ["Scroll of Proverbs", "Quill"]
+  }
+};
+//step1
+guests.BRUTUS = {
+  title: "Senator",
+  region: "Rome",
+  dietaryPreference: "Vegan",
+  pastGifts: ["Silver Dagger", "Marble Bust"]
+};
+//step2
+guests.CICERO.pastGifts.push("Golden Lyre");
+//step3 rome
+const antonyRegion = guests.ANTONY.region;
+//step4
+delete guests.CICERO;
+//step5
+const generalProfile = guests.ANTONY;
+generalProfile.region = "Egypt";
+//question 1
+//guests.ANTONY.region = Egypt 

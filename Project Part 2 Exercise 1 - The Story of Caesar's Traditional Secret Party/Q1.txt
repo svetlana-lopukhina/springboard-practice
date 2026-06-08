@@ -1,0 +1,7 @@
+pfriendName (string)
+partyPlace (string)
+shiftNumber (number)
+codedMessage (string)
+originalMessage (string or undefined)
+isPartySafe (boolean)
+

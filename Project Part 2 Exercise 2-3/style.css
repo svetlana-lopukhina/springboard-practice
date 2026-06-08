@@ -1,0 +1,163 @@
+/*Use border-box in all elements*/
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/*Add margin, padding, and border to the body*/
+body {
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  margin: 20px;
+  padding: 20px;
+  border: 2px solid orange;
+}
+.header {
+  background-color: rgba(255, 165, 0, 0.08);
+  color: rgb(215, 151, 24);
+  font-size: 22px;
+  font-style: italic;
+  font-weight: bold;
+  padding: 20px;
+  border: 1px solid orange;
+  margin-bottom: 5px; /*was collapsing with nav*/
+  display: flex;
+  flex-direction:;
+  align-items: center; /*name to the very center */
+  justify-content: space-between;
+}
+
+/*Separate sections with margins and use borders */
+section {
+  border: 1px solid orange;
+  margin: 5px 0;
+  padding: 20px;
+}
+/*Can I use only .section?*/
+.section {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+/*Apply padding below headers*/
+h1,
+h2,
+h3,
+p {
+  margin-bottom: 5px;
+  padding-bottom: 5px;
+}
+
+ul {
+  margin: 5px;
+}
+section:nth-child(odd) {
+  background-color: rgba(255, 165, 0, 0.08);
+}
+
+section:nth-child(even) {
+  background-color: rgba(103, 99, 91, 0.08);
+}
+
+a {
+  color: rgb(11, 11, 215);
+  font-style: italic;
+}
+a:hover {
+  color: rgb(33, 54, 54);
+}
+
+a:visited {
+  color: brown;
+}
+/*somthing wrong with my navigation*/
+.navigation {
+  background-color: rgba(103, 99, 91, 0.08);
+  /*padding-left: 20px;*/
+  border: 1px solid orange;
+}
+.navigation ul {
+  padding: 0 20px;
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+h2 {
+  font-size: 15px;
+  color: rgb(215, 151, 24);
+  font-style: inherit;
+  width: 100%;
+}
+h3 {
+  font-size: 20px;
+  color: rgb(215, 151, 24);
+  font-style: inherit;
+}
+
+#skills table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+#skills th,
+#skills td {
+  padding: 6px 10px;
+  text-align: left;
+}
+
+label {
+  font-weight: bold;
+}
+
+button {
+  color: rgb(49, 54, 55);
+  font-weight: bolder;
+  font-style: italic;
+}
+button:hover {
+  color: rgb(202, 15, 87);
+  cursor: pointer;
+}
+
+h3 {
+  padding-top: 20px;
+  padding-bottom: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  font-style: inherit;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+/*Make the profile picture rounded, and add a border.*/
+.image {
+  width: 120px;
+  height: 120px;
+  border: 2px solid orange;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+input,
+button,
+textarea {
+  padding: 5px 10px;
+  border: 1px solid rgb(231, 175, 7);
+  border-radius: 2px;
+  font: inherit;
+}
+
+/*remove outlines from form using focus-visible for tab */
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+a:focus-visible {
+  outline: 1px solid rgb(231, 175, 7);
+  outline-offset: 1px;
+}
+.LustName {
+  color: brown;
+}
